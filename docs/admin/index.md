@@ -45,6 +45,9 @@ Set up and look after the discussion space where players post and comment.
 
 ## Players
 
+- [Transfer project ownership](players/transfer-project-ownership.md) - hand owner-only control
+  of a project to another account. (Self-service on Gametize-powered platforms; on Gametize.com
+  it is handled by support.)
 - [The user manager role](players/user-manager-role.md) - delegate roster management without
   giving access to content or settings.
 - [Troubleshooting player sign-in](players/troubleshoot-player-sign-in.md) - help a player who
