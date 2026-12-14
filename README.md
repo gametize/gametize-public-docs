@@ -104,6 +104,7 @@ internal name.
 
 ## Current status
 
-The repository is initialised. No guides have been migrated yet - the `index.md` files in
-`docs/admin/` and `docs/player/` list the planned sections, and existing internal user
-guides are the style reference for future public rewrites.
+The repository structure and standards are in place, and the first reviewed user guides
+have been migrated under `docs/admin/` and `docs/player/`. Each `index.md` lists the
+published pages and the sections still to come. Further guides will be audited for public
+suitability one at a time before they are added.
