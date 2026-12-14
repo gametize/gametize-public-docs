@@ -13,6 +13,7 @@ wins.
 - [Filenames](#filenames)
 - [Page structure](#page-structure)
 - [Front matter](#front-matter)
+- [Feature availability](#feature-availability)
 - [Terminology](#terminology)
 - [Voice and tone](#voice-and-tone)
 - [Formatting](#formatting)
@@ -74,6 +75,9 @@ Use this skeleton. Omit sections that add nothing, but keep the order and the he
 
 <One or two short paragraphs: what it is and why a reader would use it.>
 
+<If the feature is Beta, limited to some applications, or not fully released, add an
+availability note here. See [Feature availability](#feature-availability).>
+
 ## Who can use this
 
 <Role and access requirements, in user-facing terms. Omit if everyone can.>
@@ -113,7 +117,8 @@ Guidance:
   redeemed them" beats "unfortunately".
 - Do not document behaviour you cannot confirm. Mark it:
   `> **TODO:** verify the current cooldown length against the product.` and report the open
-  item. Never ship a guessed number.
+  item. Never ship a guessed number. Pending, not-yet-live behaviour is described as intent,
+  never as fact - see [Feature availability](#feature-availability).
 
 ## Front matter
 
@@ -133,8 +138,62 @@ section: rewards
 - `description` - one sentence, under 160 characters, used by search results and indexes.
 - `audience` - `admin`, `player`, or `general`.
 - `section` - the topic area folder name, or the category for pages without an area.
+- `status` - optional. Allowed values: `general-availability` (the default when the key is
+  omitted), `beta`, `limited-availability`, or `preview`. Use it on pages whose feature is
+  not fully released, and update or remove it as the feature graduates. See
+  [Feature availability](#feature-availability).
 - Keep keys lowercase. Add no other keys unless a real consumer needs them.
 - `index.md` files may omit front matter and lead with a short paragraph instead.
+
+## Feature availability
+
+Guides are not limited to fully released features. You may create and maintain a guide for a
+feature that is **Beta**, supported only in some applications, or otherwise still under
+development. Documentation should evolve alongside the feature rather than wait for general
+availability.
+
+### State availability plainly
+
+For any page whose feature is not fully available to every reader, put a short note directly
+after the Overview. Use this block (adapt the wording to the feature):
+
+```markdown
+> **Availability:** <what works today, and where>.
+> <what is not yet supported, stated as fact, per application or audience>.
+> This guide is updated as support expands.
+```
+
+Rules for the note:
+
+- Name the concrete surfaces the reader cares about (for example "admin console", "Player web",
+  "mobile apps") and say which support the feature today.
+- Describe pending behaviour as **intent**, not as something that works now: "Players will be
+  able to ..." or "Player support is planned" - never imply the reader can rely on it today.
+- **No release commitments.** Do not publish dates, versions, quarters, or "coming in X"
+  promises unless already announced publicly. If timing is unknown, stop at "planned" or
+  "pending".
+- **No internal plan detail.** Documenting the feature does not permit describing how it is
+  being built, staged, or scheduled internally: no feature flags, entitlement keys, rollout
+  plans, engineering milestones, or unreleased components. The public-safety rules stay fully
+  in force.
+
+### Status values
+
+| `status` | Use when |
+| --- | --- |
+| omitted / `general-availability` | The feature is released and supported as documented. |
+| `beta` | The feature is public but labelled Beta or explicitly still maturing. |
+| `limited-availability` | Released, but not across all applications, plans, or audiences. |
+| `preview` | Configurable or viewable ahead of full support elsewhere. |
+
+### Update as the feature evolves
+
+- When support expands (new application, plan, or audience) or the feature graduates, update the
+  affected pages in the same change: revise the availability note, adjust or remove the `status`
+  key, and re-check links and indexes.
+- Remove stale "not yet available" caveats as soon as they stop being true - an outdated warning
+  is as much a defect as a missing one.
+- Partial documentation is fine. Publish what is true today, and mark clearly what is not.
 
 ## Terminology
 
@@ -251,7 +310,10 @@ Before proposing a change:
 
 - [ ] No internal implementation detail, code identifiers, schema, routes, or configuration.
 - [ ] No client names, credentials, personal data, or real account information.
-- [ ] No unreleased or unannounced functionality.
+- [ ] No confidential roadmap detail: unconfirmed dates, internal plans, or private
+      development workflow.
+- [ ] Beta / limited / preview features carry an accurate availability note and `status`
+      front matter; pending behaviour is described as intent, not fact.
 - [ ] No references to private repositories, internal docs, internal tickets, or internal
       workflow.
 - [ ] Screenshots and sample data are synthetic and public-safe.

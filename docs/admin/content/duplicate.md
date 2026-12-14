@@ -100,3 +100,5 @@ Use Duplicate when you want to:
 - [Importing and exporting Project files](../import-export/project-files.md)
 - [The User Manager role](../players/user-manager-role.md) - User Managers cannot
   duplicate.
+- [Flashcard Navigation](./flashcard-navigation.md) - how navigation destinations travel
+  with duplicated content.

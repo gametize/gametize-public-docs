@@ -22,8 +22,9 @@ overviews, release notes, FAQs, and troubleshooting articles.
 | Administrator user guides | Internal engineering docs and design notes |
 | Player user guides | Source code, database schema, internal configuration |
 | Feature overviews | Non-public API endpoints or integration secrets |
+| Guides for Beta and in-development features (clearly labelled) | Confidential roadmaps and internal development plans |
 | Release notes (public announcements only) | Client-specific arrangements and branding |
-| FAQs and troubleshooting | Unreleased or unannounced functionality |
+| FAQs and troubleshooting | Unconfirmed release dates or commitments to customers |
 | Public product screenshots and diagrams | Screenshots or data containing real customer information |
 
 Internal detail lives in the platform engineering documentation, not here. Do not link to
@@ -62,6 +63,9 @@ Folder routing rules and the page skeleton are in
    and what happens next. Never how the feature is built.
 2. **Verifiable.** Every documented step matches the product as it behaves today. If a
    detail cannot be confirmed, mark it as needing verification instead of guessing.
+   Beta and in-development features may be documented, as long as the page states
+   clearly what works today, in which applications, and what is still to come. See
+   [Feature availability](#feature-availability).
 3. **One topic per page.** A page answers one task or one question, and links to related
    pages rather than repeating them.
 4. **Consistent terminology.** Current product terms only (Project, Topic, Challenge,
@@ -83,7 +87,11 @@ Before any change is proposed, confirm the content contains none of the followin
 - Credentials, API keys, tokens, or personal data of any person or customer.
 - Client names, account identifiers, pricing, or commercial arrangements not already
   public.
-- Unreleased, unannounced, or roadmap functionality.
+- Confidential roadmap or internal development plans: unpublished release dates,
+  internal version planning, or features not yet cleared for any public mention.
+  (Documenting a Beta or in-development feature itself is allowed - see
+  [Feature availability](#feature-availability). What stays private is the plan
+  behind it.)
 - References to private repositories, internal documentation paths, internal ticketing,
   or development workflows.
 - Screenshots, examples, or sample files containing real customer or player data.
@@ -91,6 +99,28 @@ Before any change is proposed, confirm the content contains none of the followin
 Use generic placeholders in examples (for example `player@example.com`). If a technical
 concept reaches the user interface, describe it in the words the interface uses - not its
 internal name.
+
+## Feature availability
+
+Not every documented feature is fully released. Guides may be created and maintained for
+features that are in **Beta**, supported only in some applications, or otherwise still
+under development - documentation evolves alongside the feature instead of waiting for
+general availability.
+
+Pages like this must:
+
+- state plainly, near the top, what works today and in which applications, and what is
+  pending (the availability block in [CONTRIBUTING.md](CONTRIBUTING.md#feature-availability));
+- separate currently supported behaviour from intended behaviour, without presenting the
+  latter as a promise;
+- carry a front-matter `status` field (`general-availability`, `beta`,
+  `limited-availability`, or `preview`) and be updated as the feature ships, expands, or
+  graduates;
+- avoid unconfirmed release dates or commitments, and never expose internal roadmaps,
+  development plans, or implementation detail.
+
+All public-safety requirements above continue to apply in full to Beta and in-development
+features.
 
 ## Working in this repository
 

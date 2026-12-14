@@ -9,10 +9,9 @@ Follow **AGENTS.md** (repository root) - the shared instruction set for every ag
 tool, then **CONTRIBUTING.md** for the Markdown standard.
 
 **This repository is public.** Before writing or editing any file - including rules,
-templates, and tooling config - apply the public-safety check in AGENTS.md: no internal
-implementation detail, no credentials or personal data, no client-specific information,
-no unreleased functionality, no references to private repositories or internal
-workflows.
+templates, and tooling config - apply the public-safety check in AGENTS.md. Beta and
+in-development features MAY be documented - follow the "Feature availability" policy in
+AGENTS.md and CONTRIBUTING.md.
 
 Work only inside this repository. Do not stage, commit, or push unless explicitly
 asked.

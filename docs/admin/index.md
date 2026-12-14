@@ -23,6 +23,9 @@ Set up and look after the discussion space where players post and comment.
 
 - [Duplicate projects, topics, and content](content/duplicate.md) - copy structure and settings
   to reuse them without rebuilding.
+- [Flashcard navigation](content/flashcard-navigation.md) - link a Flashcard to one next-step
+  destination in your Project or to a web page. (Currently admin-console configuration; player
+  app support is still to come.)
 
 ## Dashboard
 

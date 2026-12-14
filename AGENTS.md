@@ -26,7 +26,10 @@ Never include:
   real player names, or account IDs.
 - Client-specific information: client names, custom deployments, bespoke features, pricing,
   contract terms, or anything agreed with one customer only.
-- Unreleased or unannounced functionality, roadmap items, or internal version planning.
+- Confidential roadmap detail: unpublished release dates, internal version planning, or
+  features not yet cleared for any public mention. (Documenting a Beta or in-development
+  feature is allowed - see "Feature availability" below. What stays private is the
+  development plan behind the feature, not the feature itself.)
 - Private repository locations, internal documentation paths, internal ticket keys,
   branch names, release processes, or other internal development workflow.
 - Screenshots or sample files containing real data. Use clearly synthetic examples.
@@ -72,15 +75,45 @@ wiki and not a staging area for internal docs.
   internal tickets. There is no valid external link from this repository to internal
   material.
 - Do not link to public pages you have not verified exist. Broken links are a public defect.
-- Availability: only document behaviour the reader can rely on. If something is limited to
-  certain plans, roles, or environments, say so in user-facing terms ("Requires the Advanced
-  plan", "Available to project owners and administrators") - never by naming an internal
-  flag, key, or configuration.
-- Keep role and permission statements at the level the interface shows them.
+- Keep role and permission statements at the level the interface shows them. If access is
+  limited to certain plans, roles, or applications, say so in user-facing terms ("Requires a paid
+  plan", "Available to project owners and administrators") - never by naming an internal flag,
+  key, or configuration.
 - Never expose how a security, fraud, rate-limiting, or abuse control works. Say only that a
   limit exists and what the user should do when they reach it.
 - Never invent product behaviour, numbers, deadlines, or limits. If a required fact is
   unknown, insert `> **TODO:** verify <fact> against the product.` and report it.
+
+## Feature availability
+
+Guides may be written and maintained for features that are not yet fully released, including
+features marked **Beta** in the product or features not yet supported across every application.
+Documentation should grow alongside the feature, not wait for general availability. When you
+write about such a feature:
+
+- **State availability plainly and early.** Near the top of the page, say what a reader can use
+  today, in which applications (for example "available in the admin console; player support
+  coming"), and any user-facing limitations. Use the availability block described in
+  [CONTRIBUTING.md - Feature availability](CONTRIBUTING.md#feature-availability).
+- **Separate current from intended behaviour.** Do not describe pending behaviour as if it
+  works now. Phrase future capability as intent, not fact, and never present it as a promise
+  the reader can depend on.
+- **No unconfirmed commitments.** Do not publish release dates, versions, target quarters, or
+  "coming soon" guarantees unless they are already public. If timing is unknown, say only that
+  support is planned or pending - no schedule.
+- **No confidential plan detail.** Being allowed to document a Beta feature does not allow
+  disclosing the internal roadmap, development timeline, engineering decisions, feature flags,
+  or unreleased components behind it. Keep the public-safety rules above in force.
+- **Use the front-matter `status` field** (`general-availability`, `beta`, `limited-availability`,
+  or `preview`) so automation and editors can track and update pages as functionality changes.
+- **Update progressively.** When part of a feature ships, expands to more applications, or reaches
+  general availability, update the affected pages in the same change: refresh the availability
+  block, the `status` field, and any "not yet available" caveats. Remove the limitations once they
+  no longer apply rather than letting stale warnings stand.
+- If you are unsure whether a feature is cleared for public mention at all, **ask before
+  publishing** - documenting it is encouraged once the feature itself is public-facing, but a
+  genuinely private feature stays private.
+
 
 ## Structure and filenames
 
