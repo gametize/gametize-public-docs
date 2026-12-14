@@ -1,0 +1,263 @@
+# Documentation standard - gametize-public-docs
+
+How content in this repository is structured, named, written, and linked. Applies to
+human writers and AI agents alike.
+
+Read [AGENTS.md](AGENTS.md) first - its public-safety rules override everything here. If a
+formatting rule ever conflicts with keeping content public-safe, keeping content public-safe
+wins.
+
+## Contents
+
+- [Where content goes](#where-content-goes)
+- [Filenames](#filenames)
+- [Page structure](#page-structure)
+- [Front matter](#front-matter)
+- [Terminology](#terminology)
+- [Voice and tone](#voice-and-tone)
+- [Formatting](#formatting)
+- [Links](#links)
+- [Images and assets](#images-and-assets)
+- [Line endings and encoding](#line-endings-and-encoding)
+- [Review checklist](#review-checklist)
+
+## Where content goes
+
+```
+docs/
++-- admin/                  Guides for people who set up and manage a project
+|   +-- index.md
+|   +-- <area>/             Topic area, e.g. rewards/, content/, players/, analytics/
+|   |   +-- index.md        Optional once an area grows beyond a few pages
+|   |   +-- <page>.md
+|   |   +-- images/
+|   +-- images/             Assets for pages directly under admin/
++-- player/                 Guides for people who participate
+    +-- index.md
+    +-- <area>/             e.g. getting-started/, rewards/, leaderboard/
+    +-- images/
+```
+
+Rules:
+
+- **Audience first, topic second.** Choose `admin/` or `player/` based on who acts, not who
+  configures the feature. A feature with both an admin setup and a player experience gets
+  two pages that link to each other.
+- Group pages into an `<area>/` subfolder when a folder would otherwise hold many unrelated
+  files. Reuse an existing area name before inventing a new one.
+- Future categories are siblings of `admin/` and `player/`: `release-notes/`, `faq/`,
+  `troubleshooting/`, `feature-overviews/`, `reference/`. Create one only when its first
+  page exists, and give it an `index.md`.
+- Every folder with content has an `index.md` that lists its pages with a one-line
+  description of each.
+- Never mirror internal folder names or internal document titles.
+
+## Filenames
+
+- Lowercase kebab-case: `private-rewards.md`, `passwordless-sign-in.md`.
+- Name the topic, not the document type. Do not append `-guide`, `-doc`, `-manual`, or
+  `-how-to` - everything here is a guide.
+- No dates, version numbers, ticket keys, client names, or author initials in filenames.
+- ASCII only; no spaces, underscores, apostrophes, or accented characters.
+- Prefer the shortest name that is still unambiguous inside its folder.
+- Keep a filename stable once published. Renames are worse than imperfect names - if you
+  must rename, update every link to it.
+
+## Page structure
+
+Use this skeleton. Omit sections that add nothing, but keep the order and the headings.
+
+```markdown
+# <Feature>: <what the reader will do>
+
+## Overview
+
+<One or two short paragraphs: what it is and why a reader would use it.>
+
+## Who can use this
+
+<Role and access requirements, in user-facing terms. Omit if everyone can.>
+
+## What you need first
+
+<Prerequisites as a short list. Omit if there are none.>
+
+## <Task section - a gerund or instruction, e.g. "Create a private reward">
+
+1. Numbered steps, one action per step.
+2. Name each control exactly as the interface shows it, in **bold**.
+3. State what happens after the final step.
+
+## <Optional second task section>
+
+## Things to know
+
+<Limitations, edge cases, and common misunderstandings.>
+
+## Troubleshooting
+
+<Symptom -> cause -> fix. Only for problems the reader can act on.>
+
+## Related documentation
+
+- [Page title](../area/page.md)
+```
+
+Guidance:
+
+- **Title.** A sentence fragment that names the topic and the outcome. Do not prefix it with
+  "User Guide:" - the folder already says that.
+- Start with the common path. Put variants, bulk options, and advanced cases after it.
+- One page answers one job. Split it when a reader would only need half of it.
+- Write limitations as facts, not apologies: "Rewards cannot be deleted once a player has
+  redeemed them" beats "unfortunately".
+- Do not document behaviour you cannot confirm. Mark it:
+  `> **TODO:** verify the current cooldown length against the product.` and report the open
+  item. Never ship a guessed number.
+
+## Front matter
+
+Each content page starts with front matter so automation and future publishing tools can
+filter and route it:
+
+```markdown
+---
+title: Private rewards
+description: Restrict a reward so only the players you assign can see and redeem it.
+audience: admin
+section: rewards
+---
+```
+
+- `title` - matches the H1 exactly.
+- `description` - one sentence, under 160 characters, used by search results and indexes.
+- `audience` - `admin`, `player`, or `general`.
+- `section` - the topic area folder name, or the category for pages without an area.
+- Keep keys lowercase. Add no other keys unless a real consumer needs them.
+- `index.md` files may omit front matter and lead with a short paragraph instead.
+
+## Terminology
+
+Use the terms the product uses on screen. Never use internal, legacy, or code names.
+
+| Use | Do not use |
+| --- | --- |
+| **Project** (administrators) | Game, bundle, app |
+| **Experience** (players) | Game, bundle, app |
+| **Topic** (administrators) / **Content group** (players) | Quest, maki |
+| **Content** | Item, task record |
+| **Challenge** | Maki, internal content-type codes |
+| **Player** | User, account, member (unless the UI says otherwise) |
+| **Reward** | Prize, redeemable |
+| **Points** | Score, credits (unless a specific feature names them otherwise) |
+| **Team** | Group, cohort |
+| **Completion** | Done flag, submission status |
+| **Package** | Master |
+
+Additional rules:
+
+- Match the interface exactly for buttons, page titles, field labels, tab names, and
+  messages - wrap them in **bold** the first time they appear in a step.
+- Capitalise product feature names as the product does (for example **Reward Manager**,
+  **Leaderboard**). Do not capitalise ordinary nouns ("the reward is private").
+- Spell out an abbreviation once at first use, then use the short form. Avoid acronyms a
+  reader would have to look up.
+- Say "select", not "click" or "click on", for buttons and links; say "enter" for fields;
+  say "choose" for options in a list.
+- If the interface wording differs between administrator and player views, use the wording
+  of the page's audience.
+
+## Voice and tone
+
+- Second person, present tense: "You assign players to the reward."
+- Lead with the action, then the condition: "Select **Save** to publish the reward."
+- One idea per sentence. Aim for short sentences and plain words.
+- Explain why a step matters only when it prevents a mistake.
+- No marketing language, no hype, no emoji, no exclamation marks in body copy.
+- British spelling throughout ("organisation", "customise"), matching the product's existing
+  public copy.
+- Be inclusive and neutral. Avoid gendered examples; use synthetic names and
+  `player@example.com` style addresses.
+- Never name a client, a customer, a person, or an internal team in body copy.
+
+## Formatting
+
+- CommonMark-style Markdown. ATX headings only (`#`, `##`), one H1 per page, no skipped
+  levels.
+- Setext headings (`===` underlines) are not used.
+- Blank line before and after every heading, list, table, code block, and blockquote.
+- Bullet lists use `-`. Ordered lists use `1.` and increment naturally.
+- Wrap body text at about 100 characters where it does not distort lists, tables, or code.
+  Do not hard-wrap inside table cells.
+- Tables for comparisons, capability matrices, and option lists. Keep cells short. Always
+  include the header row and a separator row.
+- Numbered lists only for sequences that must happen in order.
+- Fenced code blocks with a language tag for anything a reader copies, including sample
+  spreadsheet values or file formats.
+- Bold for interface controls. Italics sparingly, for emphasis only - never for a whole
+  sentence.
+- Blockquotes to reproduce interface text the reader will see, or to mark a caution. Do not
+  use them for asides or internal notes.
+- Use `---` on its own line between major parts of a long page; do not use it inside a
+  section.
+- Placeholders that are deliberate editorial markers, never shipped copy:
+ - `> **TODO:** <what to verify and how>`
+ - `> **[Screenshot placeholder]** - <what the image must show>`
+  Resolve both before a page is published.
+- No HTML in Markdown unless a renderer genuinely requires it.
+- No inline styles, no font colour, no embedded scripts or iframes.
+
+## Links
+
+- Relative links within this repository for all internal references, using the exact
+  filename: `[Assign players](./assign-players.md)`, `[Private rewards](../rewards/private-rewards.md)`.
+- Always include the `.md` extension in relative links so plain-Markdown renderers work.
+- Never link to internal engineering documentation, private repositories, internal wikis,
+  staging URLs, or ticket systems. From a public repository these are dead links and an
+  information leak.
+- External links: point only to already-public destinations (`gametize.com` and its product
+  pages, public app-store listings, public developer documentation). Verify each before
+  committing.
+- Link text describes the destination - no "here", "this link", or bare URLs.
+- Update every affected `index.md` when a page is added, renamed, or removed, then search
+  the repository for links to the old path.
+
+## Images and assets
+
+- Assets live in an `images/` folder beside the pages that use them.
+- Filenames: lowercase kebab-case, prefixed with the page they belong to when helpful -
+  `private-rewards-list.png`, `reward-visibility-setting.png`.
+- Prefer PNG for screenshots and SVG for diagrams. Keep screenshots at the smallest size that
+  stays legible, and do not commit huge originals.
+- Every image gets meaningful alt text:
+  `![The reward list showing a private reward tag on one reward](images/private-rewards-list.png)`
+- Caption the takeaway, not the pixels, in surrounding text.
+- Before committing any screenshot: crop away browser chrome and unrelated UI, and redact
+  real names, emails, avatars, IDs, organisation branding, and anything client-specific.
+  Use a demo account with synthetic data.
+- Do not commit assets you cannot confirm are free to publish.
+- Do not embed images from private storage or signed temporary URLs.
+
+## Line endings and encoding
+
+- UTF-8, no BOM.
+- LF line endings only, on every operating system.
+- ASCII punctuation in place of em/en dashes, arrows, and ellipses: use `-`, `->`, `...`.
+- Trailing newline at end of file; no trailing whitespace.
+
+## Review checklist
+
+Before proposing a change:
+
+- [ ] No internal implementation detail, code identifiers, schema, routes, or configuration.
+- [ ] No client names, credentials, personal data, or real account information.
+- [ ] No unreleased or unannounced functionality.
+- [ ] No references to private repositories, internal docs, internal tickets, or internal
+      workflow.
+- [ ] Screenshots and sample data are synthetic and public-safe.
+- [ ] Terminology table followed; UI labels match the product.
+- [ ] Page follows the skeleton and has front matter.
+- [ ] Filename, folder placement, and `index.md` entry are correct.
+- [ ] All links resolve; no TODOs left unreported.
+- [ ] LF, UTF-8, no trailing whitespace.
+- [ ] Nothing staged or committed unless the user asked for it.

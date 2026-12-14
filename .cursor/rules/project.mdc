@@ -1,0 +1,20 @@
+---
+description: Public docs conventions - see AGENTS.md
+alwaysApply: true
+---
+
+# gametize-public-docs
+
+Follow **AGENTS.md** (repository root) - the shared instruction set for every agent
+tool, then **CONTRIBUTING.md** for the Markdown standard.
+
+**This repository is public.** Before writing or editing any file - including rules,
+templates, and tooling config - apply the public-safety check in AGENTS.md: no internal
+implementation detail, no credentials or personal data, no client-specific information,
+no unreleased functionality, no references to private repositories or internal
+workflows.
+
+Work only inside this repository. Do not stage, commit, or push unless explicitly
+asked.
+
+Do not duplicate these rules here.
