@@ -6,6 +6,12 @@ administrators, and moderators.
 Each guide explains what a feature does, who can use it, what to prepare, and the steps to
 follow in the interface. Nothing here describes how the product is built.
 
+## Analytics
+
+- [Data Sync and Data Dump](analytics/data-sync-and-data-dump.md) - export your project's
+  report data to your own Supabase database, and query it from there. (Beta - must be
+  enabled for your account.)
+
 ## Community
 
 Set up and look after the discussion space where players post and comment.
@@ -52,7 +58,7 @@ Set up and look after the discussion space where players post and comment.
 ## Coming to this section
 
 Guides for these areas are being reviewed for publication and will appear here when ready:
-getting started, analytics and reporting, and platform settings.
+getting started and platform settings.
 
 ## Related documentation
 

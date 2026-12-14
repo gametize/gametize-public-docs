@@ -20,7 +20,7 @@ overviews, release notes, FAQs, and troubleshooting articles.
 | In scope | Out of scope |
 | --- | --- |
 | Administrator user guides | Internal engineering docs and design notes |
-| Player user guides | Source code, database schema, internal configuration |
+| Player user guides | Platform internals: source code, the platform's own database schema, internal configuration |
 | Feature overviews | Non-public API endpoints or integration secrets |
 | Guides for Beta and in-development features (clearly labelled) | Confidential roadmaps and internal development plans |
 | Release notes (public announcements only) | Client-specific arrangements and branding |
@@ -80,8 +80,8 @@ Folder routing rules and the page skeleton are in
 
 Before any change is proposed, confirm the content contains none of the following:
 
-- Internal implementation detail: source files, classes, database tables or columns,
-  server routes, infrastructure, hosting, or deployment behaviour.
+- Internal implementation detail: source files, classes, the platform's own database
+  tables or columns, server routes, infrastructure, hosting, or deployment behaviour.
 - Internal or non-public endpoints, configuration keys, feature flags, or environment
   names.
 - Credentials, API keys, tokens, or personal data of any person or customer.
@@ -98,7 +98,10 @@ Before any change is proposed, confirm the content contains none of the followin
 
 Use generic placeholders in examples (for example `player@example.com`). If a technical
 concept reaches the user interface, describe it in the words the interface uses - not its
-internal name.
+internal name. Where a feature hands the customer a technical surface to work with (a
+destination database they create, an export they parse), guides may document it as far as
+the customer needs to configure or use the feature - see
+[CONTRIBUTING.md - Technical content customers need](CONTRIBUTING.md#technical-content-customers-need).
 
 ## Feature availability
 
@@ -134,7 +137,9 @@ features.
 
 ## Current status
 
-The repository structure and standards are in place, and the first reviewed user guides
-have been migrated under `docs/admin/` and `docs/player/`. Each `index.md` lists the
-published pages and the sections still to come. Further guides will be audited for public
-suitability one at a time before they are added.
+The repository structure and standards are in place. The platform user guides have
+been audited and migrated under `docs/admin/` and `docs/player/` - this repository is
+now the single source of truth for public user guides (the former copies in the
+private platform repositories have been retired). Each `index.md` lists the published
+pages and the sections still to come. Further guides (new features, FAQs, release
+notes) are written and reviewed here directly.

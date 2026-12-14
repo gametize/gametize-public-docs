@@ -243,6 +243,27 @@ Additional rules:
 
 - CommonMark-style Markdown. ATX headings only (`#`, `##`), one H1 per page, no skipped
   levels.
+
+### Technical content customers need
+
+Some features hand the customer a technical surface - a destination database they create
+for themselves, an export file they parse, a key format they must recognise. Where the
+feature is public-facing and the product itself shows or delivers that surface to the
+customer, guides may document it to the depth the customer needs to configure, integrate
+with, or use the feature:
+
+- Table and column names, data types, and status values of **customer-owned** destination
+  tables (for example the Supabase tables created by a setup script the customer runs).
+- Copyable SQL examples and integration guidance that query only those customer-owned
+  tables.
+- Key and reference formats (e.g. "starts with `sb_secret_`"), with clearly synthetic
+  placeholders - never real values.
+- What is deliberately excluded from an export (e.g. quiz answer keys), since customers
+  rely on that guarantee.
+
+What stays out: the platform's own schema, internal code or route names, internal
+configuration, secrets, and security mechanics. See
+[AGENTS.md - public safety](AGENTS.md#highest-priority-public-safety).
 - Setext headings (`===` underlines) are not used.
 - Blank line before and after every heading, list, table, code block, and blockquote.
 - Bullet lists use `-`. Ordered lists use `1.` and increment naturally.
@@ -308,7 +329,9 @@ Additional rules:
 
 Before proposing a change:
 
-- [ ] No internal implementation detail, code identifiers, schema, routes, or configuration.
+- [ ] No internal implementation detail, code identifiers, platform schema, routes, or
+      configuration. (Customer-facing integration detail the product exposes is allowed -
+      see [Technical content customers need](#technical-content-customers-need).)
 - [ ] No client names, credentials, personal data, or real account information.
 - [ ] No confidential roadmap detail: unconfirmed dates, internal plans, or private
       development workflow.

@@ -296,8 +296,6 @@ organisation controls behave identically.
 
 ## Related documentation
 
-## Related documentation
-
 - [Duplicating Projects, Topics, and Content](../content/duplicate.md) - duplicated
   Projects are independent of your personal dashboard organisation.
 - [The User Manager role](../players/user-manager-role.md) - managing Players with the

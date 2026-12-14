@@ -16,8 +16,8 @@ and tooling config - not only guide content.
 Never include:
 
 - Internal implementation detail: source code, file or class names, package structure,
-  database tables or columns, SQL, server routes, framework or library names, build or
-  deployment behaviour, hosting or infrastructure detail.
+  the platform's own database tables or columns, server routes, framework or library
+  names, build or deployment behaviour, hosting or infrastructure detail.
 - Internal configuration: config files, config keys, feature flags, build profiles,
   environment names, plan or entitlement keys, rate limits, or secrets.
 - Non-public endpoints or integration internals: internal API paths, request or response
@@ -34,12 +34,38 @@ Never include:
   branch names, release processes, or other internal development workflow.
 - Screenshots or sample files containing real data. Use clearly synthetic examples.
 
+**Customer-facing technical detail is not internal detail.** When a feature intentionally
+exposes a technical surface to the customer, document that surface as far as the customer
+needs it to configure, integrate with, or use the feature - even when it looks technical.
+This includes destination database objects the customer creates in their own account
+(table and column names from the setup script a customer runs), copyable SQL or query
+examples against those customer-owned tables, key formats and where to obtain them, and
+published export file structures. Before publishing such detail, confirm all of the
+following:
+
+- the feature itself is public-facing (it appears in the product and is documented or
+  announced to customers);
+- the technical surface is visible to or handed to the customer by the product (for
+  example a downloadable setup script or an export the customer receives);
+- the detail does not reveal the **platform's own** schema, internals, or security
+  behaviour - the customer-facing destination schema is publishable; the internal source
+  schema behind an export is not;
+- no credentials, secret values, real customer identifiers, or live connection data
+  appear - placeholders only (for example `sb_secret_...` as a format example, never a
+  real key).
+
+This exception is narrow: it permits what the customer needs to operate the integration,
+nothing more. Every other public-safety prohibition above stays fully in force.
+
 If a request needs one of the above to answer, **stop and say so** rather than writing a
 compromise. Suggest the closest publicly safe wording, or ask the user to confirm the
 detail is already public.
 
 When rewriting from internal material, rewrite fully: do not carry over code identifiers,
-file names, table names, or route paths that appear in internal sources.
+file names, table names, or route paths that appear in internal sources. The one exception is
+detail the customer needs and the product already exposes to them (see "Customer-facing
+technical detail" above) - even then, take the wording from what the customer sees (the
+setup script, the export, the interface), not from internal design documents.
 
 ## What this repository is
 
