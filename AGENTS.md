@@ -39,8 +39,12 @@ exposes a technical surface to the customer, document that surface as far as the
 needs it to configure, integrate with, or use the feature - even when it looks technical.
 This includes destination database objects the customer creates in their own account
 (table and column names from the setup script a customer runs), copyable SQL or query
-examples against those customer-owned tables, key formats and where to obtain them, and
-published export file structures. Before publishing such detail, confirm all of the
+examples against those customer-owned tables, key formats and where to obtain them,
+published export file structures, and the published API contract (endpoint paths,
+request and response fields, error codes) of a customer-facing API - held as the
+canonical copy under `docs/api/openapi/`. Platform-served API documentation pages
+publish from that canonical copy, never the other way around. Before publishing such
+detail, confirm all of the
 following:
 
 - the feature itself is public-facing (it appears in the product and is documented or

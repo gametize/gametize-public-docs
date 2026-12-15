@@ -6,6 +6,12 @@ administrators, and moderators.
 Each guide explains what a feature does, who can use it, what to prepare, and the steps to
 follow in the interface. Nothing here describes how the product is built.
 
+## Administrator API
+
+- [Administrator API documentation](../api/index.md) - reference for building tools
+  against the API: content operations overview, the project JSON format, and the
+  OpenAPI specification. (Beta.)
+
 ## Analytics
 
 - [Data Sync and Data Dump](analytics/data-sync-and-data-dump.md) - export your project's

@@ -328,8 +328,8 @@ For long lists, use the **Upload Excel File** tab of the same popup.
    Example rows:
 
    ```
-   johnsmith@email.com
-   carolemason@email.com
+   alex@example.com
+   jordan@example.com
    ```
 
 3. In the **Upload a Spreadsheet** box, select **Select a file**, choose your **.xlsx** (the
