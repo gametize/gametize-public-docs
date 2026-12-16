@@ -33,19 +33,20 @@ You can use these tools from two places:
 | Pin / unpin a Project to the top | Dashboard card | Immediately |
 | Move a Project into a folder, or create a folder | Dashboard card | Immediately |
 | Remove a Project from its folder | Dashboard card | Immediately |
-| Pin / unpin, or move Projects between folders | Organize your Dashboard | When you press **Save changes** |
-| Create, rename, delete a folder | Organize your Dashboard | When you press **Save changes** |
-| Reorder Pinned, folder, and other Projects | Organize your Dashboard | When you press **Save changes** |
-| Reorder folders themselves | Organize your Dashboard | When you press **Save changes** |
-| Collapse / expand a folder | Dashboard and sidebar | Remembered for you |
+| Pin / unpin, or move Projects between folders | Organize your Dashboard | When you press **Save** |
+| Create, rename, delete a folder | Organize your Dashboard | When you press **Save** |
+| Reorder Pinned, folder, and other Projects | Organize your Dashboard | When you press **Save** |
+| Reorder folders themselves | Organize your Dashboard | When you press **Save** |
+| Collapse / expand a folder | Dashboard | Until you leave or reload (folders always open expanded) |
+| Collapse / expand a section | Sidebar | Remembered for you |
 | Filter and sort the list | Dashboard | Temporary (not saved) |
 
 > **Where you make a change decides when it is saved:**
 > - **On your Dashboard:** the **Pin to top** and **Move to folder** actions on a Project card
 >   are saved the moment you use them (a short confirmation appears).
 > - **On the Organize your Dashboard page:** nothing is saved until you press
->   **Save changes**. A bar at the bottom of the page shows how many changes you have made.
->   Press **Cancel** to undo them all. If you leave the page without saving, you are asked to
+>   **Save** (top right). **Cancel**, below it once you have made a change, undoes them
+>   all. If you leave the page without saving, you are asked to
 >   confirm, and leaving discards them.
 
 ---
@@ -72,11 +73,11 @@ Dashboard, above your folders, so your most-used or in-progress work is one glan
 
 Pinned Projects have their **own order**, independent of everything else. To change it, use
 the **Pinned Projects** group on the Organize your Dashboard page (see
-[Reordering Projects](#reordering-projects)) and press **Save changes**.
+[Reordering Projects](#reordering-projects)) and press **Save**.
 
 You can also pin or unpin a Project on that page: open the Project's **...** (more options)
 menu and choose **Pin to top** or **Unpin**. As with every change on that page, it is kept
-when you press **Save changes**.
+when you press **Save**.
 
 ### Pinned Projects inside folders
 
@@ -102,39 +103,40 @@ apply to every folder:
 
 You can create a folder from either place:
 
-- **From a Project card:** on the card, click **Move to folder** -> **New folder...**, type a
-  name in the box that appears, then click **Create**. The Project is filed into the new
+- **From a Project card:** on the card, click **Move to folder...** -> **New folder...**, type
+  a name in the box that appears, then click **Add**. The Project is filed into the new
   folder immediately.
-- **From Organize your Dashboard:** open the **Folders** view in the left panel, click
-  **Add folder**, type a name, and click **Add** (or press Enter). The folder is created
-  when you press **Save changes**.
+- **From Organize your Dashboard:** click **Add folder** (top right of the list), type a
+  name in the box that opens just below it, and click **Add** (or press Enter). The new
+  folder appears after your other folders, highlighted, and is created when you press
+  **Save**.
 
 Folder names are limited to 100 characters, and each of your folders must have a unique
 name.
 
 ### Rename a folder
 
-1. Go to **Organize your Dashboard** and open the **Folders** view.
+1. Go to **Organize your Dashboard**.
 2. Open the folder's **...** (more options) menu and choose **Rename...**.
 3. Type the new name and press Enter (or Esc to cancel). The new name is kept when you press
-   **Save changes**.
+   **Save**.
 
 ### Delete a folder
 
-1. In the **Folders** view, open the folder's **...** (more options) menu and choose
+1. On **Organize your Dashboard**, open the folder's **...** (more options) menu and choose
    **Delete folder...**.
 2. Confirm. The message explains that the folder's Projects move to **Other Projects** and
    that no Project is deleted.
-3. Press **Save changes** to delete the folder.
+3. Press **Save** to delete the folder.
 
 **Deleting a folder never deletes any Projects.** The Projects it held move to
 **Other Projects** (your unfiled list).
 
 ### Reorder folders
 
-In the **Folders** view, drag a folder by the handle at its left, or open the folder's
+On **Organize your Dashboard**, drag a folder by the handle at its left, or open the folder's
 **...** (more options) menu and choose **Move to top** or **Move to bottom**. Press
-**Save changes** to keep the new order.
+**Save** to keep the new order.
 
 ---
 
@@ -142,9 +144,9 @@ In the **Folders** view, drag a folder by the handle at its left, or open the fo
 
 ### One Project at a time (from the card)
 
-1. On the Project's card, click **Move to folder** (folder icon).
-2. Choose a folder from the menu. The Project is filed there immediately
-   ("Moved to the folder.").
+1. On the Project's card, click **Move to folder...** (folder icon).
+2. Choose a folder from the menu (the folder it is already in is ticked). The Project is filed
+   there immediately ("Moved to the folder.").
 3. To take a Project out of its folder, open the same menu and choose **Remove from folder**
    ("Removed from the folder."). It returns to **Other Projects**.
 
@@ -153,27 +155,22 @@ In the **Folders** view, drag a folder by the handle at its left, or open the fo
 1. Open the Project's **...** (more options) menu and choose **Move to folder...**.
 2. Pick a folder, or choose **Remove from folder** to return the Project to
    **Other Projects**.
-3. Make any other changes you need, then press **Save changes**.
+3. Make any other changes you need, then press **Save**.
 
 ### By dragging
 
-In the **Folders** view of the Organize your Dashboard page, you can drag a Project from one
-folder into another, into an empty folder, or out into **Other Projects**. If a folder is
-collapsed, hold the Project over it for a moment and it opens. Press **Save changes** to keep
-the move.
+On the Organize your Dashboard page, you can drag a Project from one folder into another,
+into an empty folder, or out into **Other Projects**. If a folder is collapsed, hold the
+Project over it for a moment and it opens. Press **Save** to keep the move.
 
 ---
 
 ## Reordering Projects
 
 Reordering sets the sequence Projects appear in *your* list. Do it on the **Organize your
-Dashboard** page. The page has two views, which you choose in the left panel:
-
-- **Project library** - every Project in the same order as your Dashboard: **Pinned
-  Projects** first, then each folder's Projects, then **Other Projects** (the Projects that
-  are not pinned or in a folder).
-- **Folders** - the same groups as collapsible folder sections, where you can also add,
-  rename, delete and reorder folders and drag Projects between them.
+Dashboard** page. It lists every Project in the same order as your Dashboard: **Pinned
+Projects** first, then each folder (collapsible, with its Projects), then **Other Projects**
+(the Projects that are not pinned or in a folder).
 
 Two ways to set the order - mix them freely:
 
@@ -182,11 +179,11 @@ Two ways to set the order - mix them freely:
 - **Move to top / Move to bottom** - open the Project's **...** (more options) menu for a
   one-click move within its group.
 
-When you are done, press **Save changes**. If you leave the page without saving, you'll be
+When you are done, press **Save**. If you leave the page without saving, you'll be
 asked to confirm first, and leaving discards the changes.
 
 > **Searching and filtering while you organise.** The search box and the **Filters** in the
-> left panel (**Status**, **Visibility** and **Folder**) hide non-matching Projects so you can
+> left panel (**Folder**, **Status** and **Visibility**) hide non-matching Projects so you can
 > work on a shorter list. While a search or filter is active, dragging is paused so hidden
 > Projects can't be moved by accident. The **...** (more options) menu actions still work.
 > Clear the search and filters to drag again.
@@ -223,21 +220,21 @@ Dashboard (next to the filter and sort controls).
 
 On this page you can:
 
-- Switch between the **Project library** and **Folders** views in the left panel.
 - Reorder Pinned Projects, folders, and the Projects in each group (drag, or **Move to top** /
   **Move to bottom** in the **...** (more options) menu).
 - Pin or unpin Projects, and move them into, between, or out of folders.
 - Add, rename, delete, collapse, and reorder folders.
-- Search by name, and filter by **Status** (Published / Not published), **Visibility**
-  (Public / Private), or **Folder**.
+- Search by name, and filter by **Folder**, **Status** (Published / Not published), or
+  **Visibility** (Public / Private).
 
 Each Project shows its ID, whether it is published, and whether it is public or private.
 
-**What saves when:** every change on this page is held until you press **Save changes**. A
-bar at the bottom of the page shows how many changes you have made; **Cancel** undoes them
-all. If you navigate away with unsaved changes, you'll be asked to confirm, and leaving
-discards them. If something goes wrong while saving, an error message explains it and the
-page reloads what was saved, so you can check the list and try again.
+**What saves when:** every change on this page is held until you press **Save** at the top
+right of the page. **Save** stays greyed out until you change something, then shows how many
+changes you have made; **Cancel**, just below it, undoes them all. If you navigate away with
+unsaved changes, you'll be asked to confirm, and leaving discards them. If something goes
+wrong while saving, an error message explains it and the page reloads what was saved, so you
+can check the list and try again.
 
 ---
 
@@ -271,7 +268,7 @@ and the Organize your Dashboard page.
 - **Deleting a folder is safe.** It never deletes Projects - they move to **Other Projects**.
 - **The Organize page needs Save.** Pin and folder actions on Dashboard cards are instant, but
   every change on the Organize your Dashboard page only sticks after you press
-  **Save changes**.
+  **Save**.
 - **Sorting is temporary.** Use it to scan the list; it never overwrites your saved order.
 
 ---
@@ -282,7 +279,7 @@ and the Organize your Dashboard page.
 No. Organisation is personal to you and stored only for your account.
 
 **I dragged Projects into an order but it didn't stick.**
-Changes on the Organize your Dashboard page only save when you press **Save changes**. Only
+Changes on the Organize your Dashboard page only save when you press **Save**. Only
 the **Pin to top** and **Move to folder** actions on Dashboard cards save immediately.
 
 **What happens to the Projects in a folder when I delete the folder?**
