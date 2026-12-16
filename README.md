@@ -39,7 +39,6 @@ gametize-public-docs/
 +-- CONTRIBUTING.md            Documentation standard: structure, style, filenames
 +-- .gitignore
 +-- .cursor/rules/project.mdc  Thin Cursor pointer at this standard
-+-- .github/copilot-instructions.md
 +-- CLAUDE.md
 +-- docs/
     +-- admin/                 Administrator guides   (audience: admin)
@@ -127,10 +126,9 @@ features.
 
 ## Working in this repository
 
-- AI agents must follow [AGENTS.md](AGENTS.md). Cursor, VS Code Copilot, and Claude Code
-  reach it through thin pointer files (`.cursor/rules/project.mdc`,
-  `.github/copilot-instructions.md`, `CLAUDE.md`) - the conventions themselves are not
-  duplicated per tool.
+- AI agents must follow [AGENTS.md](AGENTS.md). Cursor reaches it through
+  `.cursor/rules/project.mdc`; Claude Code through `CLAUDE.md`. VS Code Copilot loads
+  `AGENTS.md` directly. The conventions themselves are not duplicated per tool.
 - Writers follow [CONTRIBUTING.md](CONTRIBUTING.md) for format, style, and file naming.
 - Propose changes through a branch and pull request so the public-safety review happens
   before merge. Do not commit or push unless you have been asked to.
