@@ -21,7 +21,8 @@ overviews, release notes, FAQs, and troubleshooting articles.
 | --- | --- |
 | Administrator user guides | Internal engineering docs and design notes |
 | Player user guides | Platform internals: source code, the platform's own database schema, internal configuration |
-| Feature overviews | Non-public API endpoints or integration secrets |
+| Administrator API reference (guides + OpenAPI specification) | Non-public API endpoints or integration secrets |
+| Feature overviews | Confidential roadmaps and internal development plans |
 | Guides for Beta and in-development features (clearly labelled) | Confidential roadmaps and internal development plans |
 | Release notes (public announcements only) | Client-specific arrangements and branding |
 | FAQs and troubleshooting | Unconfirmed release dates or commitments to customers |
@@ -43,6 +44,9 @@ gametize-public-docs/
 +-- docs/
     +-- admin/                 Administrator guides   (audience: admin)
     |   +-- index.md
+    +-- api/                   Administrator API reference (audience: admin, technical)
+    |   +-- index.md
+    |   +-- openapi/           Machine-readable specs and example files
     +-- player/                Player guides          (audience: player)
         +-- index.md
 ```
@@ -135,9 +139,19 @@ features.
 
 ## Current status
 
-The repository structure and standards are in place. The platform user guides have
-been audited and migrated under `docs/admin/` and `docs/player/` - this repository is
-now the single source of truth for public user guides (the former copies in the
-private platform repositories have been retired). Each `index.md` lists the published
-pages and the sections still to come. Further guides (new features, FAQs, release
-notes) are written and reviewed here directly.
+The repository structure and standards are in place. The platform user guides live
+under `docs/admin/` and `docs/player/` - this repository is the single source of
+truth for public user guides. The Administrator API documentation - overview, the
+project JSON reference, and the public OpenAPI specification under `docs/api/` - is
+maintained here. Each `index.md` lists the published pages and the sections still to
+come. Further guides (new features, FAQs, release notes) are written and reviewed
+here directly.
+
+### Maintaining the API reference
+
+`docs/api/openapi/project-tools.yaml` is the canonical **public** copy of the
+Administrator API specification. Any specification served from a Gametize product
+page is published from this file - never edit a served copy independently. When a
+documented Administrator API operation changes, update this specification and the
+`docs/api/` guides together so they stay consistent with the product.
+

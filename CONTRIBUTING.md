@@ -27,12 +27,16 @@ wins.
 ```
 docs/
 +-- admin/                  Guides for people who set up and manage a project
-|   +-- index.md
+    |   +-- index.md
 |   +-- <area>/             Topic area, e.g. rewards/, content/, players/, analytics/
 |   |   +-- index.md        Optional once an area grows beyond a few pages
 |   |   +-- <page>.md
 |   |   +-- images/
 |   +-- images/             Assets for pages directly under admin/
++-- api/                    Administrator API reference (technical admin audience)
+|   +-- index.md
+|   +-- <page>.md
+|   +-- openapi/            Machine-readable artifacts: specs (.yaml), examples (.json)
 +-- player/                 Guides for people who participate
     +-- index.md
     +-- <area>/             e.g. getting-started/, rewards/, leaderboard/
@@ -46,9 +50,14 @@ Rules:
   two pages that link to each other.
 - Group pages into an `<area>/` subfolder when a folder would otherwise hold many unrelated
   files. Reuse an existing area name before inventing a new one.
-- Future categories are siblings of `admin/` and `player/`: `release-notes/`, `faq/`,
-  `troubleshooting/`, `feature-overviews/`, `reference/`. Create one only when its first
-  page exists, and give it an `index.md`.
+- Future categories are siblings of `admin/`, `api/`, and `player/`: `release-notes/`,
+  `faq/`, `troubleshooting/`, `feature-overviews/`, `reference/`. Create one only when its
+  first page exists, and give it an `index.md`.
+- `api/` holds the Administrator API reference. Machine-readable artifacts (OpenAPI
+  specifications, example documents) live in `docs/api/openapi/` and are the canonical
+  public copies - platform-served documentation pages publish from them, never the other
+  way around. Pages that embed or link an artifact use relative links within this
+  repository.
 - Every folder with content has an `index.md` that lists its pages with a one-line
   description of each.
 - Never mirror internal folder names or internal document titles.
