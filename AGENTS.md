@@ -1,8 +1,9 @@
 # Agent instructions - gametize-public-docs
 
 Source of truth for every AI agent working in this repository (Cursor, VS Code Copilot,
-Claude Code, and automation). `.cursor/rules/project.mdc` points here - do not duplicate
-these instructions.
+Claude Code, and automation). `.cursor/rules/project.mdc` points here.
+`.github/copilot-instructions.md` is only `../AGENTS.md`. Do not duplicate these
+instructions.
 
 **This repository is public.** Everything you write can be read by anyone, including
 competitors and the general public. Treat a public-safety breach as more serious than an
