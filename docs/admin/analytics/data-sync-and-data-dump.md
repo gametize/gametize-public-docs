@@ -490,11 +490,24 @@ settings and never moves data.
   tables - they hold exactly one state.
 - **Player Export Settings.** Three switches on the Data Sync tab decide how much
   Player detail the exports carry: **Include player names**, **Include player email
-  addresses**, and **Include player media links** (profile photos plus photos or
-  videos submitted to Challenges). All are **off by default** - nothing ships unless
-  you enable it. Owner / Project Administrator only (others see the current state,
-  disabled). Changing a setting takes effect from the next successful sync or dump;
-  a run already in flight finishes with the setting that was active when it started.
+  addresses**, and **Include player-entered responses and media**. The last switch
+  covers everything players put into a Challenge themselves - the text and form
+  answers they type (including dates and numbers), the photos or videos they submit,
+  and their profile photos. All three are **off by default** - nothing ships unless
+  you enable it. When the responses and media switch is **off**, exports still carry
+  the reporting facts (Player, Challenge, Topic, and Project references, dates,
+  points, completion status) and any choice a Player made from options you
+  predefined - for example a Quiz, Poll, Survey, or Personality Quiz answer, or a
+  selected item or rating in a form - but leave out anything the Player typed or
+  uploaded. A response that combines a predefined option with a written note or an
+  attachment therefore keeps the option and drops the note and the file. Owner /
+  Project Administrator only (others see the current state, disabled). Because this
+  switch now covers more than the earlier media-only option, it starts **off for
+  every Project, including Projects that previously turned media links on** - turn
+  it on to resume exporting media links and to add response content. Changing a
+  setting takes effect from the next successful sync or dump;
+  a run already in flight stops rather than publish with settings you did not
+  approve for it.
   For **Data Sync**, turning a switch off clears the previously exported values on
   the next successful sync (the snapshot is fully replaced). For **Data Dump**,
   published versions are frozen history - earlier dump versions keep whatever they
