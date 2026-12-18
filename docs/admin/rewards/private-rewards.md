@@ -34,9 +34,14 @@ Manager** - individually, in bulk, or by spreadsheet.
 
 ## Who can do this
 
-Managing Reward visibility and assigned Players is available to the **Project Owner**,
-**Project Administrator**, and **Moderator** roles on the Project. The **User Manager** role
-cannot change Reward visibility or manage Reward Players.
+Reward roles split by task:
+
+- **Owners and Project Administrators** can do everything in this guide: set a Reward's
+  visibility, create and edit Rewards, and manage the assigned Players list.
+- **Moderators** can reach the **Players Manager** from a private Reward's row and add or
+  remove assigned Players. Moderators cannot create Rewards or change a Reward's visibility,
+  points, or other settings.
+- The **User Manager** role cannot manage Reward visibility or assigned Players.
 
 If a control described in this guide is missing for you, check your role on the Project.
 
@@ -61,7 +66,8 @@ If a control described in this guide is missing for you, check your role on the 
   assigned Player must still meet it.
 - **Price and limits.** Points cost, stock ("overall limit"), and per-Player redemption
   rules continue to apply exactly as for a public Reward.
-- **Categories and filters.** A private Reward still sits in the categories you assign - assigned Players just see it within them; other Players do not see it at all.
+- **Categories and filters.** A private Reward still sits in the categories you assign -
+  assigned Players just see it within them; other Players do not see it at all.
 
 ### Practical use cases
 
@@ -189,8 +195,8 @@ What this means in practice:
 ### Save behaviour
 
 The visibility note updates live as you toggle the options, before saving. Saving applies
-the change immediately for Players. If you navigate away with unsaved changes, the admin console's
-standard "leave site?" guard applies as on any admin form.
+the change immediately for Players. If you navigate away with unsaved changes, the admin
+console's standard "leave site?" guard applies as on any admin form.
 
 ---
 
@@ -201,7 +207,7 @@ standard "leave site?" guard applies as on any admin form.
 Every Reward row in the **Reward Manager** list shows its visibility inline with the other
 status information:
 
-> **Reward ID: 234**  |  *(green dot)* Published  |  **Private**  |  Categories: ...
+> **Reward ID: 234** | *(green dot)* Published | **Private** | Categories: ...
 
 The label is either **Public** or **Private**, with a small status icon.
 
@@ -213,11 +219,13 @@ For a **private** Reward, the row's action links include:
 
 where **N** is the number of Players currently assigned.
 
-- **Players Manager (0)** is a strong signal the Reward is effectively live to nobody - open it and assign Players (or switch it back to public).
+- **Players Manager (0)** is a strong signal the Reward is effectively live to nobody -
+  open it and assign Players (or switch it back to public).
 - Public Rewards show no Players Manager link - they need no list.
 
-Other row actions (for reference): **Edit Reward**, and, depending on Reward type,
-**Voucher Codes**, **Redeem for Players**, and **Redemption History**.
+Other row actions (for reference): **Edit Reward** (Owners and Administrators only), and,
+depending on Reward type and stock, **Voucher Codes**, **Redeem for Players**, and
+**Redemption History**.
 
 > **[Screenshot placeholder]** - Reward Manager list showing one Private row with
 > **Players Manager (12)** and another with **Players Manager (0)**, plus a Public row
@@ -236,9 +244,9 @@ You reach it from:
 ### Page layout
 
 - **Title:** **Reward Manager: Players**, with the context line **For Reward: <reward
-  name>**. The breadcrumb trail above reads
-  **Dashboard > Project Manager > Reward Manager > Players** - use it to jump back to the
-  Reward Manager or Project without the browser's back button.
+  name>**. The breadcrumb trail above reads **Dashboard > Project Manager > Reward Manager >
+  Players** - use it to jump back to the Reward Manager or Project without the browser's
+  back button.
 - **Assigned Players** section with the explanation:
   > These are the players who are allowed to see and redeem this reward. Other players in
   > this project will not see this reward at all.
@@ -265,9 +273,9 @@ page beneath the table.
   > There are no players assigned to this reward yet.
 - Plus a persistent alert box (also shown above the list) on a zero-assignee private Reward:
   > No players have been assigned to this reward yet. Until at least one player is assigned,
-  > no one will be able to see or redeem this reward **Add players**
+  > no one will be able to see or redeem this reward **Add Players**
 
-  The **Add players** link opens the Add Players popup immediately.
+  The **Add Players** link opens the Add Players popup immediately.
 - A search with no match:
   > This player is not found.
 
@@ -293,7 +301,8 @@ tabs: **Select From List** and **Upload Excel File**.
 ### A. Individual or multiple Players (from the list)
 
 1. Select **Add Players**.
-2. In the **Select From List** tab, find Players using the **"Filter by keywords"** search - the list already excludes Players assigned to this Reward, so everyone shown can be added.
+2. In the **Select From List** tab, find Players using the **"Filter by keywords"** search -
+   the list already excludes Players assigned to this Reward, so everyone shown can be added.
 3. Tick the checkbox beside each Player to add, or use the **select-all** checkbox in the
    column header to tick every Player shown on the current page. The "N selected" counter
    updates as you go.
@@ -345,7 +354,7 @@ For long lists, use the **Upload Excel File** tab of the same popup.
 
 ### Operation feedback
 
-- Success toast after list-based adds: **"The player(s) have been added!"**
+- Success toast after list-based adds: **"The Player(s) have been added!"**
 - The Assigned Players table refreshes, and the Reward Manager row count in
   **Players Manager (N)** updates on the next list load.
 - Adding an already-assigned Player is harmless - the assignment is idempotent and no
@@ -362,8 +371,9 @@ Removing a Player revokes only their **visibility** of the private Reward.
 
 1. On the Reward Player Manager, select **Remove from Reward** in the Player's row.
 2. A dedicated page opens: **Remove Player from Reward**, with a back link
-   ("**Back to Reward Player Manager**") and a summary:
-   > You are removing access to **<reward name>** from this player: **<name> (<email>)**
+   ("**Back to Reward Manager: Players**") and a summary:
+   > You are removing access to **<reward name>** from this player:
+   > **<name> (<email>)**
    >
    > **What happens when you remove this player:**
    > - This player will no longer see this reward in the rewards store, and can no longer
@@ -372,7 +382,7 @@ Removing a Player revokes only their **visibility** of the private Reward.
    > - If this reward is public, this player can still see and redeem it - removal only
    >   affects players assigned to a private reward like this one.
 3. Complete the standard confirmation (type the required word, then select **Proceed**).
-   You return to the Reward Player Manager with the toast **"The player(s) have been
+   You return to the Reward Player Manager with the toast **"The Player(s) have been
    removed!"** and the row disappears.
 
 > **[Screenshot placeholder]** - the Remove Player from Reward confirmation page.
@@ -386,7 +396,7 @@ Removing a Player revokes only their **visibility** of the private Reward.
    (The header select-all is per-page here - there is no cross-page "select all players in
    this reward" link, unlike the Add popup.)
 3. Select **Next** to review the "Please confirm your selection" list.
-4. Select **Confirm**. Success toast: **"The player(s) have been removed!"** and the rows
+4. Select **Confirm**. Success toast: **"The Player(s) have been removed!"** and the rows
    disappear.
 
 ### C. Clearing the list
@@ -420,10 +430,10 @@ still applies:
 ### Administrator redemptions bypass visibility
 
 The **Redeem for Players** action (and the admin award path generally) is not restricted by
-private visibility: an administrator can redeem a private Reward for any Player **in the
-Project**, whether or not that Player is assigned. This mirrors how the admin console may also redeem
-locked Rewards on a Player's behalf. It is a support/operations shortcut; it does not make
-the Reward visible to that Player in their own store.
+private visibility: an Owner, Administrator, or Moderator can redeem a private Reward for any
+Player **in the Project**, whether or not that Player is assigned. This mirrors how the admin
+console may also redeem locked Rewards on a Player's behalf. It is a support/operations
+shortcut; it does not make the Reward visible to that Player in their own store.
 
 > **[Screenshot placeholder]** - Reward Manager row menu showing **Redeem for Players** for
 > a private Reward.
@@ -484,8 +494,9 @@ No. Assignment only makes the Reward **visible** to them. They must still unlock
 locked, and meet its points price and other redemption requirements like any other Reward.
 
 **Who can see a private Reward before I add anyone?**
-Nobody. That is expected - assign at least one Player via **Players Manager**. The admin console warns
-you about zero-assignee private Rewards on the edit form and the Player Manager page.
+Nobody. That is expected - assign at least one Player via **Players Manager**. The admin
+console warns you about zero-assignee private Rewards on the edit form and the Player
+Manager page.
 
 **A Player says the Reward "disappeared". What changed?**
 Either the Reward was switched to **Private** and that Player is not assigned, or they were
@@ -511,10 +522,12 @@ Players per page (header select-all) until the list is clear.
 No. Past redemptions, awarded items, points, and collection/cancellation rights are
 unaffected by visibility or assignment changes.
 
-**I need to give a private Reward to a Player who is not assigned - can I just redeem it for them?**
-Yes. As an Owner/Admin/Moderator you can use **Redeem for Players** to award a private
-Reward to any Player in the Project, assigned or not. They still will not *see* the Reward
-in their own store unless you also assign them.
+**I need to give a private Reward to a Player who is not assigned - can I just redeem it for
+them?**
+Yes. As an Owner/Administrator/Moderator you can use **Redeem for Players** to award a
+private Reward to any Player in the Project, assigned or not. They still will not *see* the
+Reward in
+their own store unless you also assign them.
 
 **Do Players get a notification when they are added or removed?**
 No. Assignment changes are silent - the Reward just appears or disappears in their store.
@@ -543,5 +556,5 @@ processed row by row; failures are reported per row.
   Project roster.
 - [Duplicating Projects, Topics, and Content](../content/duplicate.md) - what Duplicate
   carries across for private Rewards.
-- [Importing and exporting Project files](../import-export/project-files.md) - how
+- [Importing and Exporting Project Files](../import-export/project-files.md) - how
   visibility and assignments survive a file round trip.

@@ -40,8 +40,8 @@ applies them on import.
 | **Moderator** | No | No |
 | **User Manager** | No | No |
 
-> **Gametize.com:** exporting is part of the paid **Content Export** feature. If your
-> subscription plan does not include it, the **Export Project** and **Export Topic** tools show a
+> **Gametize.com:** exporting is a **paid feature** - it depends on your subscription plan. If
+> your plan does not include it, the **Export Project** and **Export Topic** tools show a
 > **Locked** tag and take you to the plan-upgrade screen instead. Importing is available on all
 > plans.
 
@@ -53,8 +53,8 @@ click **Export Project**. On the export screen, click **Download Export File**.
 **Export a Topic** - open the Topic, click **Tools**, scroll to **Export**, and click
 **Export Topic**, then **Download Export File**.
 
-**Import into a new Project** - from the Project creation options, choose to import, then upload
-your file. The platform creates the Project for you.
+**Import into a new Project** - from the Project creation options, select **Select an import
+file**, then upload your file. The platform creates the Project for you.
 
 **Import into an existing Project** - open the Project, click **Tools**, and click
 **Import Project**. The import screen explains: *"This import will add new Topics. However,
@@ -105,6 +105,7 @@ Every Topic in the Project is included, in your Topic display order:
 | Published state | Controls auto-publish on import - see *After the Import*. |
 | Allow Players to reset Topic progress | |
 | Completion feedback popup | |
+| Hide completed Content from the Topic list | |
 | Maximum number of Content per Topic | |
 | Topic bonus points | |
 | Unlocking rules | e.g. "unlocks after Topic A is completed". Re-linked to the new copies on import. |
@@ -118,8 +119,8 @@ All Content inside each Topic is included. The common data points are:
 
 | Area | Data points |
 | --- | --- |
-| Basics | Title, description, main image and image display style, Content type. |
-| Completion | Repeat frequency (Once, Anytime, Hourly, Twice a day, Daily, Weekly, Monthly), repeat until correct, minimum view duration, photo-only, location-only, completion count limit, admin-approval-to-complete, private completion. |
+| Basics | Title, description, main image and image display style, Content type. Flashcard navigation (the next-step destination) travels too, and is re-linked to the new copies on import. |
+| Completion | Repeat frequency (default once per player; otherwise Anytime, Every hour, Every 12 hours, Every 24 hours, Every week, Every month), repeat until correct, minimum view duration, photo-only, location-only, completion count limit, admin-approval-to-complete, private completion. |
 | Answers (Quiz-type Content) | Quiz style (e.g. single-select, multi-select, hangman, reorder, spin the wheel, scratch card, memory, watch a video), random option order, correct answer key, per-option text/image/value/points/feedback, option feedback messages. |
 | Feedback | Correct and incorrect completion messages. |
 | Points | Points and second points with limits, vote points with limit, bonus points and per-member requirement, team bonus points and team size requirement, how team points are shared among members. |
@@ -246,8 +247,8 @@ Players are already working on.
 
 1. **Publish states.** Content keeps its published/unpublished state from the file. A Topic is
    auto-published only if it was published **and** at least one of its Content items is
-   published. Imported **Rewards, Achievements, and Maps start unpublished** - publish them when
-   ready.
+   published. Imported **Rewards and Maps start unpublished** - publish them when ready. Imported
+   **Achievements start published**, exactly as when you create one in the admin console.
 2. **Gametize.com: new-Project imports start private.** Importing as a new Project keeps it
    private (invite-only) until you publish it and choose its visibility - an exception is made
    only for files created with the platform's AI tools, which arrive public and published.
