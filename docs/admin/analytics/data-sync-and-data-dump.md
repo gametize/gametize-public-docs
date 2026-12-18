@@ -502,9 +502,9 @@ settings and never moves data.
   uploaded. A response that combines a predefined option with a written note or an
   attachment therefore keeps the option and drops the note and the file. Owner /
   Project Administrator only (others see the current state, disabled). Because this
-  switch now covers more than the earlier media-only option, it starts **off for
-  every Project, including Projects that previously turned media links on** - turn
-  it on to resume exporting media links and to add response content. Changing a
+  switch now covers more than the earlier media-only option, a Project that
+  previously turned media links on keeps them, and the same switch now also
+  covers typed answers and form entries - turning it off stops both. Changing a
   setting takes effect from the next successful sync or dump;
   a run already in flight stops rather than publish with settings you did not
   approve for it.
