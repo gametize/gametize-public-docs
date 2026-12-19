@@ -56,9 +56,9 @@ If a button described here is missing for you, check your role on the Project.
 
 ### Opening the Reward Manager
 
-From your Project's admin navigation, open the Rewards area. The page is titled
-**Reward Manager**, with the context line **For Project: <your project>**. Beneath the
-title you will see:
+Open **Project Tools** (the wrench button on the right edge of your Project's screens) and
+select the **Reward Manager** tile. The page is titled **Reward Manager**, with the context
+line **For Project: <your project>**. Beneath the title you will see:
 
 - a **New Reward** button (top right),
 - a row of **Bulk Actions** links, including **Reorder Rewards**,
@@ -112,7 +112,7 @@ Depending on your role, the Reward type, and remaining stock, each row can offer
 | --- | --- | --- |
 | **Edit Reward** | Owners and administrators | Open the edit form. |
 | **Players Manager (N)** | Owners, administrators, moderators | Assigned-Players page for a private Reward; N is the count. |
-| **Voucher Codes** | Owners, administrators, moderators | Codes page for a voucher-code Reward. |
+| **Voucher Codes** | Owners and administrators | Codes page for a voucher-code Reward. |
 | **Redeem for Players** | Owners, administrators, moderators | Grant this Reward to one or many Players from the admin console. Hidden when the Reward is sold out. |
 | **Redemption History** | Owners, administrators, moderators | Per-Reward list of redemptions, with collect and cancel actions. |
 | **Publish** / **Unpublish** | Owners and administrators | Change the Reward's publication state. |
@@ -207,7 +207,7 @@ rule is satisfied.
 
 ### 8. Create and publish
 
-Select **Create Reward**. The Reward Manager opens with the confirmation "Your reward has
+Select **Create Reward**. The Reward Manager opens with the confirmation "Your Reward has
 been created!" - and the new Reward is listed as **Not published**.
 
 **New Rewards always start unpublished.** Players cannot see or redeem an unpublished
@@ -272,7 +272,8 @@ how long:
 | Before collection only (default) | Yes - while the redemption has not been collected yet. |
 | Any time | Yes - even after the Reward has been collected. |
 
-A cancelled redemption gives the Player their Points back. With the default setting, once
+A cancelled redemption gives the Player their Points back and restores the Reward's stock
+(**Remaining** count increases by one). With the default setting, once
 a redemption is collected, only an administrator can cancel it (from **Redemption
 History**); the Player's own cancellation is blocked because the Reward "has already been
 collected".
@@ -308,8 +309,10 @@ Select **Edit Reward** on the row. The form opens as **Edit Reward** with every 
 value filled in, including the option and voucher-code states (which are locked -
 "Reward options enabled" / "Voucher codes enabled").
 
-Make your changes and select **Save Changes**. The list returns with "Your updates are
-saved." Edits apply immediately to the store: Players see the new name, image,
+Make your changes and select **Save Changes**. The form reloads with the confirmation "Your
+updates are saved." - use the breadcrumb at the top of the page to return to the Reward
+Manager and see the updated row. Edits apply immediately to the store: Players see the new
+name, image,
 description, and price on their next view.
 
 Things to keep in mind while editing:
@@ -335,7 +338,7 @@ Deleting is permanent, so it goes through a dedicated confirmation page.
    - Players who have **already collected** the Reward keep it.
 2. Type **confirm** in the box and select **Proceed**.
 
-The list returns with "Your reward has been deleted!"
+The list returns with "Your Reward has been deleted!"
 
 Because uncollected redemptions are lost without refund, prefer **Unpublish** if you
 only need to stop a Reward from being redeemed - and handle outstanding collections
@@ -352,7 +355,8 @@ first (collect or cancel them in **Redemption History**) if you must delete.
 - **Sold-out Rewards drop their admin shortcut.** When a limited Reward's remaining
   count reaches zero, **Redeem for Players** disappears from its row.
 - **Reward names and descriptions are Player-facing copy.** Players see exactly what you
-  type in the Rewards store and redemption receipts.
+  type in the Rewards store and in their redeemed rewards list (**Rewards I've
+  Redeemed**).
 - **Ordering matters to Players.** Players browse Rewards in the order you arrange -
   use **Bulk Actions -> Reorder Rewards** to put priority Rewards first.
 - **Deletion vs history.** Deleting a Reward does not erase what Players already
