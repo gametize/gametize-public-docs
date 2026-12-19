@@ -61,6 +61,9 @@ Set up and look after the discussion space where players post and comment.
 
 ## Rewards
 
+- [Reward Manager: browse, create, and manage rewards](rewards/manage-rewards.md) -
+  browse and search your rewards, and create, edit, publish, and delete them, including
+  collection, cancellation, and admin-only settings.
 - [Private rewards](rewards/private-rewards.md) - restrict a reward to the players you assign,
   and manage that list.
 

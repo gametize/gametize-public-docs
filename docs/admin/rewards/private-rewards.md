@@ -552,6 +552,8 @@ processed row by row; failures are reported per row.
 
 ## Related documentation
 
+- [Reward Manager: browse, create, and manage rewards](./manage-rewards.md) - the core
+  reward workflow: list, create, edit, publish, delete, and fulfilment settings.
 - [The User Manager role](../players/user-manager-role.md) - inviting and managing the
   Project roster.
 - [Duplicating Projects, Topics, and Content](../content/duplicate.md) - what Duplicate
