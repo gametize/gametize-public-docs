@@ -230,8 +230,8 @@ On this page you can:
 Each Project shows its ID, whether it is published, and whether it is public or private.
 
 **What saves when:** every change on this page is held until you press **Save** at the top
-right of the page. **Save** stays greyed out until you change something, then shows how many
-changes you have made; **Cancel**, just below it, undoes them all. If you navigate away with
+right of the page. **Save** stays greyed out until you change something; **Cancel**, just below
+it, undoes them all. If you navigate away with
 unsaved changes, you'll be asked to confirm, and leaving discards them. If something goes
 wrong while saving, an error message explains it and the page reloads what was saved, so you
 can check the list and try again.
@@ -303,6 +303,8 @@ organisation controls behave identically.
 
 ## Related documentation
 
+- [Create a project](../projects/create-a-project.md) - the **New Project** button on your
+  dashboard starts a project.
 - [Duplicating Projects, Topics, and Content](../content/duplicate.md) - duplicated
   Projects are independent of your personal dashboard organisation.
 - [The User Manager role](../players/user-manager-role.md) - managing Players with the

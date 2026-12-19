@@ -6,6 +6,12 @@ administrators, and moderators.
 Each guide explains what a feature does, who can use it, what to prepare, and the steps to
 follow in the interface. Nothing here describes how the product is built.
 
+## Account
+
+- [Your account settings](account/account-settings.md) - update your profile and email,
+  choose notification emails, set a password, enable two-factor authentication, or request
+  account deletion.
+
 ## Administrator API
 
 - [Administrator API documentation](../api/index.md) - reference for building tools
@@ -58,6 +64,19 @@ Set up and look after the discussion space where players post and comment.
   giving access to content or settings.
 - [Troubleshooting player sign-in](players/troubleshoot-player-sign-in.md) - help a player who
   cannot receive or use their verification code.
+
+## Projects
+
+- [Create a project](projects/create-a-project.md) - start a project from scratch, a template,
+  or an imported file.
+- [Project settings](projects/project-settings.md) - edit the title, image, Project Code,
+  support email, privacy, and advanced behaviour (Teams, Communities, comment limits).
+- [Publish and unpublish a project](projects/publish-and-privacy.md) - make a project live or
+  hide it again, and control who can join with privacy and guest sign-in.
+- [Project Tools overview](projects/project-tools.md) - find every manager and setting for a
+  project from the Project Tools menu, by role.
+- [Reset or delete a project](projects/reset-and-delete.md) - clear player activity or content,
+  or remove a project permanently.
 
 ## Rewards
 
