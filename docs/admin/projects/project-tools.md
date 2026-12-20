@@ -42,7 +42,7 @@ as a full-screen **Project Tools** popup from the tools button.
 | **Community Manager** | Set up discussion boards. See [Create and update boards](../community/create-and-update-boards.md). |
 | **Pop-up Alert** | In-app alerts shown to players. |
 | **Custom Email Templates** | Override the emails this project sends to players. |
-| **File Manager** | Reuse uploaded images and files, if configured on your platform. |
+| **File Manager** | Reuse uploaded images and files, if configured on your platform. See [File Manager](../import-export/file-manager.md). |
 | **Admin Logs** | A history of administrator actions in this project. |
 
 ### User Management & Awardables

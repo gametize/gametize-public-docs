@@ -52,8 +52,14 @@ Set up and look after the discussion space where players post and comment.
 
 ## Import and export
 
+- [File Manager](import-export/file-manager.md) - upload and reuse images and documents in a
+  project, and get embed links for video files. (Availability depends on your platform.)
 - [Import and export project files](import-export/project-files.md) - download a project or topic as a
   portable file and recreate it elsewhere.
+- [Start a project from a template file](import-export/project-templates.md) - download a
+  ready-made project template and import it as a new project.
+- [Spreadsheet bulk imports](import-export/spreadsheet-bulk-imports.md) - use an Excel file to
+  invite, organise, and reward many players at once.
 
 ## Players
 

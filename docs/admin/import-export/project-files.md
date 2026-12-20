@@ -290,6 +290,8 @@ No. These tools are for the Project Owner and Project Administrators.
 
 ## Related documentation
 
+- [Start a project from a template file](./project-templates.md) - the same import flow, used
+  with a template from the public template library.
 - [Community Settings](../community/community-settings.md) - the Community appearance
   fields that travel inside the file.
 - [Creating and Updating Boards](../community/create-and-update-boards.md) - Community boards

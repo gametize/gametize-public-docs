@@ -67,7 +67,7 @@ The hub offers three alternatives to building from scratch:
 
 | Option | When to use it |
 | --- | --- |
-| **Start from a template** / **Browse templates** | Pick a ready-made project and customise it. Where the in-app template gallery is available, select **Select a template**; otherwise **Download a template** opens the public template library, and you then import the downloaded file. |
+| **Start from a template** / **Browse templates** | Pick a ready-made project and customise it. Where the in-app template gallery is available, select **Select a template**; otherwise **Download a template** opens the public template library, and you then import the downloaded file. See [Start a project from a template file](../import-export/project-templates.md). |
 | **Import a file** -> **Select an import file** | Recreate a project from an exported `.gametize` project file. See [Import and export project files](../import-export/project-files.md). |
 
 Imported projects follow the same post-import rules as the platform's create flow, covered in
