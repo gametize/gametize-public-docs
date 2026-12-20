@@ -303,6 +303,10 @@ organisation controls behave identically.
 
 ## Related documentation
 
+- [Project cards on your dashboard](./project-cards.md) - what each card shows and the
+  quick actions on it.
+- [Your project home screen](../projects/project-home.md) - where **Manage Project**
+  takes you, and how to share the project.
 - [Create a project](../projects/create-a-project.md) - the **New Project** button on your
   dashboard starts a project.
 - [Duplicating Projects, Topics, and Content](../content/duplicate.md) - duplicated

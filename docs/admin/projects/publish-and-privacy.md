@@ -115,5 +115,6 @@ and check the role tag on the dashboard card.
 
 - [Create a project](./create-a-project.md)
 - [Project settings](./project-settings.md)
+- [Your project home screen](./project-home.md) - the Share popup players' links come from.
 - [Reset or delete a project](./reset-and-delete.md)
 - [Organise projects on your dashboard](../dashboard/organise-projects.md)

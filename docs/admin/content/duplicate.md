@@ -49,6 +49,10 @@ On screens where Duplicate is not available for your role, the action is hidden.
    Players in the Project, and voucher codes for Rewards).
 4. Confirm with **Duplicate Project**.
 
+**Gametize.com:** the duplicated Project starts on the **Basic Plan**. If the original is
+on a paid plan and you want the copy on a similar plan, you will need to upgrade the
+duplicated Project's plan after it is created.
+
 You are taken to the **new** Project's Topic list , ready to open
 Topics, rename the Project, or continue editing.
 

@@ -47,6 +47,8 @@ Set up and look after the discussion space where players post and comment.
 
 ## Dashboard
 
+- [Project cards on your dashboard](dashboard/project-cards.md) - read what each project
+  card shows and use its quick actions.
 - [Organise projects on your dashboard](dashboard/organise-projects.md) - pin projects, group them
   into personal folders, and set your own order.
 
@@ -75,8 +77,14 @@ Set up and look after the discussion space where players post and comment.
 
 - [Create a project](projects/create-a-project.md) - start a project from scratch, a template,
   or an imported file.
+- [Your project home screen](projects/project-home.md) - the project's landing page in the
+  admin console, and how to share it with players via link, code, QR, or live feeds.
 - [Project settings](projects/project-settings.md) - edit the title, image, Project Code,
   support email, privacy, and advanced behaviour (Teams, Communities, comment limits).
+- [Project Customizer](projects/project-customizer.md) - choose the menu buttons players see,
+  and set the project's background images.
+- [Embed code and API access](projects/embed-and-api.md) - embed the project on your website,
+  and find its API secret key (Enterprise platforms).
 - [Publish and unpublish a project](projects/publish-and-privacy.md) - make a project live or
   hide it again, and control who can join with privacy and guest sign-in.
 - [Project Tools overview](projects/project-tools.md) - find every manager and setting for a

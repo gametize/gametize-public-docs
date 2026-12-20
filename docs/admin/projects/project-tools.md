@@ -36,7 +36,7 @@ as a full-screen **Project Tools** popup from the tools button.
 | --- | --- |
 | **Analyze this Project** | Where AI content generation is available: an assessment of your content, structure, and player engagement. |
 | **Project Settings** | Title, image, description, Project Code, privacy, and advanced settings. See [Project settings](./project-settings.md). |
-| **Project Customizer** | Look and feel on the mobile apps and web: colours, banners, menu buttons. |
+| **Project Customizer** | Look and feel on the mobile apps and web: menu buttons and background images. See [Project Customizer](./project-customizer.md). |
 | **Widget Manager** | Arrange the widgets players see on the project home. |
 | **Map Manager** | Build the player map. |
 | **Community Manager** | Set up discussion boards. See [Create and update boards](../community/create-and-update-boards.md). |
@@ -102,6 +102,8 @@ If a tool you expect is missing, ask the project owner to check your role in the
 
 ## Related documentation
 
+- [Your project home screen](./project-home.md)
+- [Project Customizer](./project-customizer.md)
 - [Create a project](./create-a-project.md)
 - [Project settings](./project-settings.md)
 - [Publish and unpublish a project](./publish-and-privacy.md)
