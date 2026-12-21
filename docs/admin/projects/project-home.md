@@ -56,9 +56,9 @@ an **edit** link beside the Packages row.
 
 Below the header, the Project's **announcement** block shows any Project-level
 announcement - a short notice you create there that is shown to players in the Project.
-Owners and administrators can create, edit, or remove it from this block. An announcement
-is independent of the Project's published state - it reaches players inside Projects they
-can already access.
+Owners and administrators can create, edit, or remove it from this block. Players receive the
+note once the Project is published and they can access it. See
+[Announcements](./announcements.md).
 
 ## The Topic List
 

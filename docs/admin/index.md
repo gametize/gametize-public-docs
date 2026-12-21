@@ -51,6 +51,9 @@ Set up and look after the discussion space where players post and comment.
   card shows and use its quick actions.
 - [Organise projects on your dashboard](dashboard/organise-projects.md) - pin projects, group them
   into personal folders, and set your own order.
+- [Your Billing Summary on Gametize.com](dashboard/billing-summary.md) - what the billing
+  block and the plan details on your project cards tell you about your subscription.
+  (Gametize.com only.)
 
 ## Import and export
 
@@ -83,6 +86,12 @@ Set up and look after the discussion space where players post and comment.
   support email, privacy, and advanced behaviour (Teams, Communities, comment limits).
 - [Project Customizer](projects/project-customizer.md) - choose the menu buttons players see,
   and set the project's background images.
+- [Pop-up Alerts](projects/pop-up-alerts.md) - show players a full-screen image or embedded
+  web page when they enter the project.
+- [Announcements](projects/announcements.md) - pin a short note to the project home or the
+  Rewards section for players to see.
+- [Custom Email Templates](projects/custom-email-templates.md) - rewrite the subject and body
+  of the emails this project sends to players. (Paid plans on Gametize.com.)
 - [Embed code and API access](projects/embed-and-api.md) - embed the project on your website,
   and find its API secret key (Enterprise platforms).
 - [Publish and unpublish a project](projects/publish-and-privacy.md) - make a project live or

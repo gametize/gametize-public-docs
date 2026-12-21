@@ -14,11 +14,17 @@ status: limited-availability
 images for content and banners, PDFs, and documents you link players to. Instead of
 re-uploading the same image on every form, pick it from your library.
 
-> **Availability:** File Manager is a platform configuration. On many Gametize-powered
-> platforms it is available to project owners and administrators; on **Gametize.com** it is
-> off by default - if your **File Manager** tool shows a **Locked** tag, contact your platform
-> administrator (Gametize.com customers: contact support). This guide describes the tool when
-> it is enabled.
+> **Availability:** File Manager is a platform configuration. When it is enabled, it is
+> available to project owners and administrators. When it is **not** configured for your
+> platform you will not be able to open it - and the way it is hidden differs:
+>
+> - On **Enterprise platforms**, the **File Manager** tool still appears in **Project Tools**
+>   but carries a **Locked** tag and the note "File Manager is not configured for this
+>   platform. Please contact your system administrator."
+> - On **Gametize.com**, File Manager is off by default and the **File Manager** tool does not
+>   appear in **Project Tools** at all. To have it enabled, contact support.
+>
+> This guide describes the tool when it is enabled.
 
 ## Who can use this
 
@@ -84,7 +90,7 @@ longer display it. Delete only files you are sure are unused.
 | Problem | Cause and fix |
 | --- | --- |
 | Upload is rejected | The format or size is not supported (30 MB max; images, PDF, Word, Excel, PowerPoint only). Convert or compress the file and try again. |
-| **File Manager** tile shows **Locked** | File Manager is not configured for your platform - ask your platform administrator. |
+| No **File Manager** tool in Project Tools (Gametize.com) or a **Locked** tag (Enterprise platforms) | File Manager is not configured for your platform - ask your platform administrator (Gametize.com: contact support). |
 | A file you deleted is still referenced | Re-upload a file with the same purpose and re-point the content to it from the file's form. |
 
 ## Related documentation

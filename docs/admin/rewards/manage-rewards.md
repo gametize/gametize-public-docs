@@ -386,6 +386,8 @@ the Reward is collected. An owner or administrator can still cancel it from
 
 ## Related documentation
 
+- [Announcements](../projects/announcements.md) - pin a short note to the top of the
+  Rewards section for players to see.
 - [Private Rewards and the Reward Player Manager](./private-rewards.md) - restrict a
   Reward to the Players you assign.
 - [Duplicate projects, topics, and content](../content/duplicate.md) - what happens to

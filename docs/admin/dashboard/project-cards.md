@@ -130,6 +130,8 @@ across your whole list, not just the cards currently on screen - see
 
 - [Organising Projects on Your Dashboard](./organise-projects.md) - pinning, folders,
   ordering, search, filter, and sort.
+- [Your Billing Summary on Gametize.com](./billing-summary.md) - what the plan bars on the
+  cards mean for your subscription, and where to fix them. (Gametize.com only.)
 - [Your Project Home Screen](../projects/project-home.md) - what you see after you press
   **Manage Project**, and how to share the Project.
 - [Publish and privacy](../projects/publish-and-privacy.md) - what publishing changes for

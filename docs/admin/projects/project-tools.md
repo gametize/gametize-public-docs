@@ -40,8 +40,8 @@ as a full-screen **Project Tools** popup from the tools button.
 | **Widget Manager** | Arrange the widgets players see on the project home. |
 | **Map Manager** | Build the player map. |
 | **Community Manager** | Set up discussion boards. See [Create and update boards](../community/create-and-update-boards.md). |
-| **Pop-up Alert** | In-app alerts shown to players. |
-| **Custom Email Templates** | Override the emails this project sends to players. |
+| **Pop-up Alert** | In-app alerts shown to players. See [Pop-up Alerts](./pop-up-alerts.md). |
+| **Custom Email Templates** | Override the emails this project sends to players. See [Custom Email Templates](./custom-email-templates.md). |
 | **File Manager** | Reuse uploaded images and files, if configured on your platform. See [File Manager](../import-export/file-manager.md). |
 | **Admin Logs** | A history of administrator actions in this project. |
 
