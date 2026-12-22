@@ -30,7 +30,9 @@ completely optional, and changes nothing else about how the Flashcard behaves.
 > **Availability:** Navigation is **available now in the admin console** - you can set, change,
 > and review destinations on any Flashcard, and they survive duplication and file export/import.
 > **Player web and the mobile apps do not yet show a navigation control on Flashcards**, so Players
-> cannot use the destination yet. Player support is planned; there is no announced date. You can
+> cannot use the destination yet. The destination is already returned by the Player API in the
+> Challenge's detail response, so a custom integration built on the API can use it today. Player
+> app support is planned; there is no announced date. You can
 > prepare navigation today and it takes effect for Players when their apps support it. See
 > *What Players see today* below.
 
@@ -69,7 +71,8 @@ Content list).
 ### 2. Find the Navigation section
 
 Scroll to **Advanced Settings** on the Flashcard form. The **Navigation** section sits below
-*Unlocking Rules* and *Add Event Meta*, and is collapsed by default on a new Flashcard:
+**Lock this Content?** and **Event Information** (and the **View Settings** schedule section),
+and is collapsed by default on a new Flashcard:
 
 > **View Navigation** *(Optional)*
 
@@ -113,7 +116,7 @@ shown at a time.
 - For **URL** types, type the address into the text field.
 - For the built-in screens (**Activities**, **Achievements**, **Teams**, **Rewards**, **Boards**,
   **Community**, **Leaderboard**, **Leaderboard Overview**, **Project Home**), there is nothing
-  else to set. The section notes: *"Navigates to a built-in screen of this Project."*
+  else to set. The section notes: *"Opens a built-in screen in this Project."*
 
 Destination dropdowns show each item with a status dot and its reference number, the same style used
 by Map hotspots:
@@ -167,9 +170,10 @@ Notes on specific types:
   and Boards/Community only if discussions are enabled.
 - **URLs.** The address must start with `http://`, `https://`, or `www.`, and is limited to 500
   characters. Use the new-tab option when you want Players to keep the Project open behind the link.
-- The same destinations are available when you build Map hotspots, so the two features are easy to
-  keep consistent. Flashcard Navigation has **no** position, size, or label settings - those belong
-  to Maps only.
+- The destination list mirrors the types used by Map hotspots, so the two features are easy to keep
+  consistent - with small differences: the Flashcard selector also offers **Boards** and
+  **Leaderboard Overview**, and Maps only offer **Project Home** on Topic-level maps. Flashcard
+  Navigation has **no** position, size, or label settings - those belong to Maps only.
 
 ---
 
@@ -201,6 +205,9 @@ Being straight with your audience about this avoids confusion:
 | Destination survives duplication, and file export/import | Yes | - |
 | Destination kept intact and ready for Player apps | Yes | - |
 | A visible button or link on the Flashcard inside Player web / mobile | Not yet | Planned |
+
+The one exception: the destination is already served through the Player API on the Challenge's
+detail response, so integrations built directly on the API can read it now.
 
 So right now, Players will not notice anything different about a Flashcard that has navigation - it
 still reads and closes as before. The value of setting it up early is that the links are in place
@@ -256,8 +263,9 @@ else's content.
 
 **When a destination cannot be resolved** - for example it referred to content that is not in the
 file, or the type of link isn't supported - the import does **not** fail. That one link is skipped,
-the rest of the content imports normally, and the import report shows a warning naming the Flashcard
-affected. Re-create that destination afterwards if you still want it.
+the rest of the content imports normally, and the import report shows a warning identifying the
+affected Flashcard by its ID. Find that Flashcard in the Content list and set its destination
+again if you still want it.
 
 **Limitations to expect:**
 
@@ -292,7 +300,8 @@ affected. Re-create that destination afterwards if you still want it.
   admin console.
 - **Flashcards only.** The Navigation section appears on the Flashcard form, not on Challenge forms
   (Quiz, Video, QR, Form, and the rest). Those content types use their own existing mechanisms.
-- **URL discipline.** Use full addresses (`https://` or `www.`). Other kinds of link (file shares,
+- **URL discipline.** Use full addresses (`https://`, `http://`, or `www.` - the field also
+  accepts `http://`, but prefer `https://`). Other kinds of link (file shares,
   app schemes, scripts) are rejected, as are addresses longer than 500 characters.
 - **No reporting yet.** There is no analytics on how often a navigation destination is used.
 - **Maps are the alternative** when you want several visual entry points in one place: a Map can
@@ -314,8 +323,8 @@ publish it.
 **The dropdown shows a destination I deleted.** Refresh the Flashcard edit page; the lists are built
 when the page opens. The destination is still filtered out for Players immediately.
 
-**A warning appeared after importing.** It names the Flashcard whose destination could not be
-resolved. Open that Flashcard, set the destination again, and save. Everything else imported
+**A warning appeared after importing.** It identifies the Flashcard by its ID. Open that Flashcard
+(look it up in the Content list), set the destination again, and save. Everything else imported
 normally.
 
 **I duplicated a Flashcard into another Project and lost its link.** Expected - see

@@ -39,11 +39,21 @@ Set up and look after the discussion space where players post and comment.
 
 ## Content
 
+- [Create and manage Content](content/manage-content.md) - browse the Content
+  list, add Challenges and Flashcards, and use the shared settings that control
+  points, repeats, limits, and messages.
 - [Duplicate projects, topics, and content](content/duplicate.md) - copy structure and settings
   to reuse them without rebuilding.
+- [Flashcards](content/flashcards.md) - add informational content that players
+  read without earning points.
 - [Flashcard navigation](content/flashcard-navigation.md) - link a Flashcard to one next-step
   destination in your Project or to a web page. (Currently admin-console configuration; player
   app support is still to come.)
+- [Manage Topics](content/manage-topics.md) - create, edit, publish, schedule,
+  categorise, reorder, archive, and delete the Topics in your project.
+- [Moderate Completions](content/moderate-completions.md) - review player
+  submissions, award bonus points, edit or delete completions, and complete
+  Challenges for players.
 
 ## Dashboard
 

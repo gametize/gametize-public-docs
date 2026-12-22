@@ -76,7 +76,8 @@ The body of the page is the Project's **Topic List**:
 - **Search box** - filter the Topic list by keyword.
 
 Selecting a Topic takes you to its content list. Creating, editing, and ordering Topics
-and Challenges are covered in the content guides.
+and Challenges are covered in [Manage Topics](../content/manage-topics.md) and
+[Create and manage Content](../content/manage-content.md).
 
 ## Sharing the Project with Players
 

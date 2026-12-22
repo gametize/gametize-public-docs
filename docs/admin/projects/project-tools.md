@@ -27,7 +27,7 @@ as a full-screen **Project Tools** popup from the tools button.
 
 | Tool | What it does |
 | --- | --- |
-| **New Topic** | Create a Topic - from scratch, from a template, or with AI where content generation is available. See [Start from a template](./templates.md) and [Create a project with AI](./create-a-project-with-ai.md) (enhance mode). |
+| **New Topic** | Create a Topic - from scratch, from a template, or with AI where content generation is available. See [Manage Topics](../content/manage-topics.md), [Start from a template](./templates.md) and [Create a project with AI](./create-a-project-with-ai.md) (enhance mode). |
 | **Import Project** | Import the content of an existing `.gametize` project file into this project. See [Import and export project files](../import-export/project-files.md). |
 
 ### General
@@ -62,7 +62,7 @@ as a full-screen **Project Tools** popup from the tools button.
 
 | Tool | What it does |
 | --- | --- |
-| **Moderate Completions** | Approve or reject player submissions and award extra points. |
+| **Moderate Completions** | Review player submissions, award extra points, and delete completions. See [Moderate Completions](../content/moderate-completions.md). |
 | **Moderate Comments** | Review comments across the project. |
 
 ### Export (owner and administrators)
