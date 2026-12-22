@@ -37,7 +37,8 @@ creation rights.
 1. On your **Dashboard**, select **New Project**.
 2. Choose the import option (**Import a file** -> **Select an import file**). Where your
    platform shows an in-app template gallery, you can pick a template there instead - it
-   creates the new project for you directly, with no file to download.
+   creates the new project for you directly, with no file to download. See
+   [Start from a template](../projects/templates.md).
 3. Upload the `.gametize` file you downloaded.
 4. The platform creates a new project from the template and opens its topic list.
 
@@ -72,6 +73,8 @@ see [Importing and Exporting Project Files](./project-files.md).
 ## Related documentation
 
 - [Create a project](../projects/create-a-project.md) - all the ways to start a project.
+- [Start from a template](../projects/templates.md) - the in-app Template Library, when your
+  platform has it.
 - [Importing and Exporting Project Files](./project-files.md) - the file format, what it
   contains, and post-import checks.
 - [Publish and unpublish a project](../projects/publish-and-privacy.md) - make your new

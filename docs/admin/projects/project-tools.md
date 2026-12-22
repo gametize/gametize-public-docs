@@ -27,14 +27,14 @@ as a full-screen **Project Tools** popup from the tools button.
 
 | Tool | What it does |
 | --- | --- |
-| **New Topic** | Create a Topic - from scratch, from a template, or with AI where content generation is available. |
+| **New Topic** | Create a Topic - from scratch, from a template, or with AI where content generation is available. See [Start from a template](./templates.md) and [Create a project with AI](./create-a-project-with-ai.md) (enhance mode). |
 | **Import Project** | Import the content of an existing `.gametize` project file into this project. See [Import and export project files](../import-export/project-files.md). |
 
 ### General
 
 | Tool | What it does |
 | --- | --- |
-| **Analyze this Project** | Where AI content generation is available: an assessment of your content, structure, and player engagement. |
+| **Analyze this Project** | Where AI content generation is available: an assessment of your content, structure, and player engagement. See [Analyze this Project](./analyze-this-project.md). |
 | **Project Settings** | Title, image, description, Project Code, privacy, and advanced settings. See [Project settings](./project-settings.md). |
 | **Project Customizer** | Look and feel on the mobile apps and web: menu buttons and background images. See [Project Customizer](./project-customizer.md). |
 | **Widget Manager** | Arrange the widgets players see on the project home. |
@@ -43,7 +43,7 @@ as a full-screen **Project Tools** popup from the tools button.
 | **Pop-up Alert** | In-app alerts shown to players. See [Pop-up Alerts](./pop-up-alerts.md). |
 | **Custom Email Templates** | Override the emails this project sends to players. See [Custom Email Templates](./custom-email-templates.md). |
 | **File Manager** | Reuse uploaded images and files, if configured on your platform. See [File Manager](../import-export/file-manager.md). |
-| **Admin Logs** | A history of administrator actions in this project. |
+| **Admin Logs** | A history of administrator actions in this project. See [Project Admin Logs](./admin-logs.md). |
 
 ### User Management & Awardables
 

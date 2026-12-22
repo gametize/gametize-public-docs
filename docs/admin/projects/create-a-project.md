@@ -16,7 +16,8 @@ name the project and set a few basics, then add content afterwards.
 From the **Dashboard**, select **New Project** to open the project creation hub, titled
 **How would you like to create a project?** (If AI content creation is available on your
 platform, the hub leads with an AI option instead: describe your audience and goals and the
-assistant drafts the project structure for you.)
+assistant drafts the project structure for you. See
+[Create a project with AI](./create-a-project-with-ai.md).)
 
 ## Who can create projects
 
@@ -67,7 +68,7 @@ The hub offers three alternatives to building from scratch:
 
 | Option | When to use it |
 | --- | --- |
-| **Start from a template** / **Browse templates** | Pick a ready-made project and customise it. Where the in-app template gallery is available, select **Select a template**; otherwise **Download a template** opens the public template library, and you then import the downloaded file. See [Start a project from a template file](../import-export/project-templates.md). |
+| **Start from a template** / **Browse templates** | Pick a ready-made project and customise it. Where the in-app template gallery is available, select **Select a template**; otherwise **Download a template** opens the public template library, and you then import the downloaded file. See [Start from a template](./templates.md) and [Start a project from a template file](../import-export/project-templates.md). |
 | **Import a file** -> **Select an import file** | Recreate a project from an exported `.gametize` project file. See [Import and export project files](../import-export/project-files.md). |
 
 Imported projects follow the same post-import rules as the platform's create flow, covered in
@@ -96,6 +97,8 @@ Another project already has that code. Try a variation; codes are shared platfor
 ## Related documentation
 
 - [Project settings](./project-settings.md) - change the title, image, code, and advanced options.
+- [Create a project with AI](./create-a-project-with-ai.md) - let Gametize AI draft the structure
+  (where enabled).
 - [Publish and unpublish a project](./publish-and-privacy.md) - make the project live and set privacy.
 - [Reset or delete a project](./reset-and-delete.md) - the other project lifecycle actions.
 - [Import and export project files](../import-export/project-files.md) - move projects between platforms.

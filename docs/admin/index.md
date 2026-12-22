@@ -80,6 +80,14 @@ Set up and look after the discussion space where players post and comment.
 
 - [Create a project](projects/create-a-project.md) - start a project from scratch, a template,
   or an imported file.
+- [Start from a template](projects/templates.md) - copy a ready-made project, topic, challenge,
+  or flashcard from the in-app Template Library.
+- [Create a project with AI](projects/create-a-project-with-ai.md) - describe your audience and
+  goals and let Gametize AI draft a project blueprint. (Rolling out; off by default today.)
+- [Analyze this Project](projects/analyze-this-project.md) - an AI review of your project's
+  content and player engagement, with recommendations. (Rolling out; off by default today.)
+- [Project Admin Logs](projects/admin-logs.md) - the audit history of administrator actions in
+  a project, with search, filters, and export. (Owner-only; plan-gated on Gametize.com.)
 - [Your project home screen](projects/project-home.md) - the project's landing page in the
   admin console, and how to share it with players via link, code, QR, or live feeds.
 - [Project settings](projects/project-settings.md) - edit the title, image, Project Code,
